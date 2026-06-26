@@ -1,0 +1,38 @@
+[
+  {
+    "id": 101,
+    "name": "Developer Laptop",
+    "category": "Electronics/Computers/Laptops",
+    "price": 1299.99,
+    "type": "physical",
+    "weight": 2.1,
+    "shipping_cost_per_kg": 5.0
+  },
+  {
+    "id": 102,
+    "name": "Wireless Mouse",
+    "category": "Electronics/Computers/Accessories",
+    "price": 49.99,
+    "type": "physical",
+    "weight": 0.15,
+    "shipping_cost_per_kg": 8.0
+  },
+  {
+    "id": 201,
+    "name": "Python Mastery Video Course",
+    "category": "Education/Programming",
+    "price": 99.99,
+    "type": "digital",
+    "file_size_mb": 450.0,
+    "download_url": "https://example.com/downloads/python_mastery.zip"
+  },
+  {
+    "id": 202,
+    "name": "System Architecture E-Book",
+    "category": "Education/Books",
+    "price": 29.99,
+    "type": "digital",
+    "file_size_mb": 12.5,
+    "download_url": "https://example.com/downloads/architecture_ebook.pdf"
+  }
+]
